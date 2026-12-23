@@ -244,50 +244,17 @@ const LESSONS = [
     text: 'khi ngoi hoc may tinh em luon giu lung thang mat cach man hinh mot khoang vua phai. hai ban tay dat nhe nhang len hang phim co so. cac ngon tay cong tu nhien va luon tro ve vi tri cu sau moi lan an phim.'
   },
 
-  // ================= CẤP ĐỘ 7: CÁC BÀI KIỂM TRA ĐÁNH GIÁ (TESTS) =================
+  // ================= CẤP ĐỘ 7: BÀI KIỂM TRA ĐÁNH GIÁ (TEST) =================
   {
-    id: 'test_quick_2m',
+    id: 'test_final_hk1_15m',
     level: 'Kiểm tra',
     category: 'Kiểm tra đánh giá',
     isTest: true,
-    title: 'Kiểm Tra Nhanh (2 Phút)',
-    desc: 'Đo tốc độ phản xạ và độ chính xác trong 2 phút',
-    badge: 'Tia Chớp Bàn Phím',
-    duration: 120,
-    text: 'f j a s d f g h j k l ba me ca ga ban but con nha hoa ve vui be xe me bo di hoc bai cham chi hoa sen ban mai mat troi toa nang'
-  },
-  {
-    id: 'test_standard_5m',
-    level: 'Kiểm tra',
-    category: 'Kiểm tra đánh giá',
-    isTest: true,
-    title: 'Kiểm Tra Tiêu Chuẩn (5 Phút)',
-    desc: 'Bài kiểm tra 5 phút đánh giá năng lực gõ câu hoàn chỉnh',
-    badge: 'Chiến Binh Bàn Phím',
-    duration: 300,
-    text: 'mua xuan da ve tren que huong em. muon hoa dua no khoe sac tham. chu chim hót vang tren canh cay xanh. moi buoi sang em thuc day som tap the duc roi chuan bi sach vo den truong. em rat yeu gio hoc tin hoc vi em duoc hoc cach go ban phim bang muoi ngon tay. go ban phim dung cach giup em lam bai nhanh hon va bao ve doi tay khoe manh.'
-  },
-  {
-    id: 'test_comprehensive_10m',
-    level: 'Kiểm tra',
-    category: 'Kiểm tra đánh giá',
-    isTest: true,
-    title: 'Kiểm Tra Toàn Diện (10 Phút)',
-    desc: 'Đánh giá chuyên sâu 10 phút: Tốc độ WPM, CPM, Độ chính xác & Biểu đồ lỗi',
-    badge: 'Quán Quân Đánh Máy 10 Phút',
-    duration: 600,
-    text: 'hoc tap la mot con duong dai doi hoi su kien tri va no luc khong ngung. doi voi mon tin hoc viec lam quen va su dung thanh thao ban phim may tinh la mot ky nang rat quan trong. khi em biet go ban phim bang muoi ngon tay em se tiet kiem duoc rat nhieu thoi gian va cong suc. hang phim co so gom co cac phim a s d f va j k l la noi ma cac ngon tay luon nghi ngoi. hai ngon tro dat len phim f va phim j luon cam nhan duoc hai vach go noi de dinh vi vi tri. tu hang co so cac ngon tay se vuon len hang tren de go cac chu cai nhu q w e r t y u i o p va dua xuong hang duoi de go z x c v b n m. ngon cai luon san sang de nhan phim cach rong rai o ben duoi. moi ngay chi can danh ra muoi lam phut luyen tap em se thay doi tay cua minh tro nen nhanh nhen va uyen chuyen hon rat nhieu. khi go phim em can nho giu lung thang va khong nhin xuong ban phim ma hay nhin vao man hinh. thanh qua se den voi nhung ai kien tri va cham chi. chuc tat ca cac ban hoc sinh hoan thanh that tot bai kiem tra muoi phut nay va dat duoc ket qua xuat sac.'
-  },
-  {
-    id: 'test_advanced_10m',
-    level: 'Kiểm tra',
-    category: 'Kiểm tra đánh giá',
-    isTest: true,
-    title: 'Kiểm Tra Nâng Cao Song Ngữ (10 Phút)',
-    desc: 'Bài thi thử thách 10 phút kết hợp Tiếng Việt và Tiếng Anh',
-    badge: 'Bậc Thầy Bàn Phím Toàn Năng',
-    duration: 600,
-    text: 'welcome to the comprehensive typing assessment. typing with all ten fingers is an essential skill in our modern digital world. practice makes perfect. every day you can improve your typing speed and accuracy. be cham ngoan hoc gioi vang loi cha me va thay co. mua xuan sang cay coi dam choi nay loc. chim hót liu lo don chao mot ngay moi. learning computers helps us discover many new things. we can read books learn science and connect with friends around the world. hay luon giu doi ban tay sach se va ngoi hoc dung tu the de giu cho doi mat va cot song luon khoe manh. chuc mung ban da kien tri luyen tap va hoan thanh tron ven bai thi.'
+    title: 'Kiểm Tra Cuối Học Kì 1 (15 Phút)',
+    desc: 'Bài kiểm tra đánh giá kỹ năng gõ 10 ngón cuối học kì 1 dành cho học sinh (15 phút)',
+    badge: 'Quán Quân Học Kì 1',
+    duration: 900,
+    text: 'chao mung cac em hoc sinh den voi bai kiem tra cuoi hoc ki 1 mon tin hoc. trong 15 phut lam bai, cac em hay binh tinh, giu tu the ngoi thang lung va dat hai ban tay dung vi tri tren hang phim co so. hai ngon tro dat nhe nhang len phim f va phim j co go noi dinh vi. cac ngon tay khac dat lan luot len a s d f va j k l de san sang bat dau. mot hoc ki 1 that vui ve va bo ich da sap khep lai. o truong, chung em duoc thay co tan tinh day bao nhieu kien thuc hay va ky nang song quy gia. moi buoi sang den lop, san truong rop bong cay xanh, tieng chim hot liu lo va tieng cuoi noi ron ra cua ban be lam cho ngay hoc them tuoi vui. trong gio tin hoc, chung em da lam quen voi may tinh, chuot, man hinh va dac biet la cach go ban phim bang 10 ngon tay. hang phim co so giup doi tay co diem tua vung chac. tu do, cac ngon tay vuon len hang phim tren de go q w e r t y u i o p va dua xuong hang phim duoi de go z x c v b n m cung dau phay va dau cham. ngon cai luon san sang nhan phim cach de tach cac tu that deu dan. ngoai cac chu cai, chung em con luyen go hang phim so tu 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 de nhap ngay thang, nam hoc 2026 va cac phep tinh co ban. khi luyen tap, dieu quan trong nhat khong phai la go that voi vang ma la go dung phim, dung ngon tay va han che sai sot. neu lo go nham, em cu binh tinh sua lai va tiep tuc nhip do deu dan. doi mat nen nhin thang vao man hinh, khong cui sat ban phim va khong nhin xuong tung phim bam. ngoi hoc dung cach giup bao ve doi mat sang khoe va cot song thang dep. nho cham chi on tap hang ngay, toc do va do chinh xac cua chung em ngay cang tien bo ro ret. moi tuan em danh khoang 20 den 30 phut de luyen tap voi cac bai ghep tu, doan van va tro choi go phim bo ich. kiem tra cuoi hoc ki 1 la dip de em the hien su kien tri, tap trung va thanh qua ren luyen cua ban than trong suot thoi gian qua. du gap tu dai hay ngan, em hay tho deu, tha long co tay va giu tinh than that thoai mai. sau bai thi nay, chung em se buoc vao hoc ki 2 voi nhieu muc tieu moi, cham ngoan hon, hoc gioi hon va biet giup do ban be cung tien bo. chuc tat ca cac em hoc sinh tu tin, binh tinh, hoan thanh xuat sac bai kiem tra 15 phut cuoi hoc ki 1 va dat duoc ket qua cao nhat.'
   }
 ];
 

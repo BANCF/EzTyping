@@ -22,16 +22,16 @@
     "studentName": "Trần Bảo Ngọc",
     "className": "1A1",
     "machineNumber": "Máy 02",
-    "lessonId": "test_1",
-    "lessonTitle": "Kiểm Tra 1: Hàng cơ sở và hàng trên (60s)",
+    "lessonId": "test_final_hk1_15m",
+    "lessonTitle": "Kiểm Tra Cuối Học Kì 1 (15 Phút)",
     "mode": "test",
     "wpm": 15,
     "cpm": 75,
     "accuracy": 100,
     "mistakesCount": 0,
-    "duration": 60,
+    "duration": 900,
     "stars": 3,
-    "badge": "Hiệp Sĩ Gõ Đúng 🛡️"
+    "badge": "Quán Quân Học Kì 1 🌟"
   },
   {
     "id": "res_demo_3",

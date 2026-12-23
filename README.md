@@ -25,10 +25,10 @@
    - **Ghép từ vựng**: Tiếng Việt không dấu và Tiếng Anh thông dụng.
    - **Đoạn văn dài**: Truyện ngụ ngôn Rùa và Thỏ, bài viết về trường lớp, hướng dẫn tư thế ngồi công thái học.
 
-3. **Bài Kiểm Tra Toàn Diện 10 Phút (600 Giây)**:
+3. **Bài Kiểm Tra Cuối Học Kì 1 (15 Phút - 900 Giây)**:
    - Đoạn văn dài, phong phú, tự động cuộn dòng chữ khi gõ.
    - Đánh giá chính xác: Tốc độ WPM (Words Per Minute), CPM (Ký tự/phút), Độ chính xác (%), Thống kê số lỗi gõ & Biểu đồ phím hay gõ nhầm.
-   - Xếp loại sao (1-3 sao) và huy hiệu danh dự: *Quán Quân Đánh Máy 10 Phút, Hiệp Sĩ Gõ Đúng, Tên Lửa Siêu Tốc*.
+   - Xếp loại sao (1-3 sao) và huy hiệu danh dự: *Quán Quân Học Kì 1, Hiệp Sĩ Gõ Đúng, Tên Lửa Siêu Tốc*.
 
 4. **Bàn phím ảo & 2 bàn tay ảo hướng dẫn ngón tay**:
    - Mã màu sắc đồng bộ ngón tay và phím (color-coded).
@@ -45,4 +45,4 @@
 1. Trên máy Giáo viên: Nhấp đúp chuột vào file **`Start_Server.bat`**.
 2. Trình duyệt tự mở trang Giáo viên tại: `http://localhost:3000/teacher.html`.
 3. Học sinh mở trình duyệt trên máy con gõ địa chỉ IP hiển thị trên bảng (Ví dụ: `http://192.168.1.15:3000`).
-4. Giáo viên chọn đề thi 10 phút và bấm **"🚀 BẮT ĐẦU BÀI KIỂM TRA"** để phát đề đồng loạt.
+4. Giáo viên chọn đề **Kiểm Tra Cuối Học Kì 1 (15 Phút)** và bấm **"🚀 BẮT ĐẦU BÀI KIỂM TRA"** để phát đề đồng loạt.

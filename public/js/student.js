@@ -7,7 +7,7 @@ class TypingApp {
       name: localStorage.getItem('student_name') || ''
     };
 
-    this.currentMode = 'typing'; // 'typing' | 'balloon' | 'racer' | 'meteor' | 'apple' | 'exam10m'
+    this.currentMode = 'typing'; // 'typing' | 'balloon' | 'racer' | 'meteor' | 'apple' | 'exam15m'
     this.currentLesson = LESSONS[0];
     this.text = this.currentLesson.text;
     this.currentIndex = 0;
@@ -189,7 +189,7 @@ class TypingApp {
     });
 
     document.getElementById('resetLessonBtn')?.addEventListener('click', () => {
-      if (this.currentMode === 'typing') {
+      if (this.currentMode === 'typing' || this.currentMode === 'exam15m') {
         this.loadLesson(this.currentLesson);
       } else if (this.currentMode === 'balloon') {
         this.games.startBalloonGame(document.getElementById('balloonGameCanvas'));
@@ -237,6 +237,7 @@ class TypingApp {
 
   switchMode(mode) {
     this.currentMode = mode;
+    this.isExamMode = false;
     this.games.stopAll();
 
     document.querySelectorAll('.mode-tab-btn').forEach(b => {
@@ -269,10 +270,11 @@ class TypingApp {
       this.appleGameContainer.classList.add('is-active');
       this.currentLessonNameDisplay.textContent = 'Trò Chơi: Hái Táo Vàng Vào Giỏ 🍎';
       this.games.startAppleGame(document.getElementById('appleGameCanvas'));
-    } else if (mode === 'exam10m') {
+    } else if (mode === 'exam15m') {
       this.typingDisplaySection.style.display = 'flex';
-      const exam10m = LESSONS.find(l => l.id === 'test_comprehensive_10m') || LESSONS[0];
-      this.loadLesson(exam10m);
+      const exam15m = LESSONS.find(l => l.id === 'test_final_hk1_15m') || LESSONS[0];
+      this.isExamMode = true;
+      this.loadLesson(exam15m);
     }
 
     this.hiddenInput.focus();
@@ -350,6 +352,7 @@ class TypingApp {
     if (this.timerVal) this.timerVal.textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
 
     this.renderText();
+    if (this.typingDisplaySection) this.typingDisplaySection.scrollTop = 0;
     this.updateStats();
     this.updateGuide();
     this.hiddenInput.focus();
@@ -541,7 +544,7 @@ class TypingApp {
       studentName: this.student.name || 'Học sinh',
       lessonId: this.currentLesson.id,
       lessonTitle: this.currentLesson.title,
-      mode: this.isExamMode ? 'test' : 'practice',
+      mode: (this.isExamMode || this.currentLesson.isTest) ? 'test' : 'practice',
       wpm,
       cpm,
       accuracy,
@@ -587,7 +590,7 @@ class TypingApp {
           id: examData.lessonId || 'exam_' + Date.now(),
           title: examData.lessonTitle || 'Bài Kiểm Tra Cả Lớp',
           text: examData.text,
-          duration: examData.durationSeconds || 600,
+          duration: examData.durationSeconds || 900,
           isTest: true
         });
       }

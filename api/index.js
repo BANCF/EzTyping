@@ -22,33 +22,16 @@ let memoryResults = [
     studentName: "Nguyễn Minh An",
     className: "3A",
     machineNumber: "Máy 01",
-    lessonId: "test_comprehensive_10m",
-    lessonTitle: "Kiểm Tra Toàn Diện (10 Phút)",
+    lessonId: "test_final_hk1_15m",
+    lessonTitle: "Kiểm Tra Cuối Học Kì 1 (15 Phút)",
     mode: "test",
     wpm: 24,
     cpm: 120,
     accuracy: 98,
     mistakesCount: 3,
-    duration: 600,
+    duration: 900,
     stars: 3,
-    badge: "Quán Quân Đánh Máy 10 Phút 🌟"
-  },
-  {
-    id: "res_demo_2",
-    timestamp: new Date().toISOString(),
-    studentName: "Trần Bảo Ngọc",
-    className: "4B",
-    machineNumber: "Máy 02",
-    lessonId: "test_standard_5m",
-    lessonTitle: "Kiểm Tra Tiêu Chuẩn (5 Phút)",
-    mode: "test",
-    wpm: 28,
-    cpm: 140,
-    accuracy: 100,
-    mistakesCount: 0,
-    duration: 300,
-    stars: 3,
-    badge: "Hiệp Sĩ Gõ Đúng 🛡️"
+    badge: "Quán Quân Học Kì 1 🌟"
   }
 ];
 

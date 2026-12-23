@@ -113,7 +113,7 @@ class TeacherDashboard {
           const opt = document.createElement('option');
           opt.value = l.id;
           opt.textContent = `${l.title} (${Math.round(l.duration / 60)} phút)`;
-          if (l.id === 'test_comprehensive_10m') opt.selected = true;
+          if (l.id === 'test_final_hk1_15m') opt.selected = true;
           group.appendChild(opt);
         });
 
@@ -126,7 +126,7 @@ class TeacherDashboard {
     this.launchExamBtn?.addEventListener('click', () => {
       const selectedId = this.examLessonSelect.value;
       const lesson = LESSONS.find(l => l.id === selectedId);
-      const duration = parseInt(this.examDurationSelect.value, 10) || 600;
+      const duration = parseInt(this.examDurationSelect.value, 10) || 900;
 
       if (!lesson) return;
 
